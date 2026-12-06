@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Practice Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Part 1: Flexbox Navbar -->
+    <header class="navbar">
+        <div class="logo">Priyanshu Prajapati</div>
+        <nav class="nav-links">
+            <a href="#home">About</a>
+            <a href="#bento">Overview</a>
+            <a href="#cards">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="main-wrapper" id="home">
+
+        <!-- Part 2: Bento Grid Section -->
+        <section id="bento" class="section-box">
+            <h2 class="heading">About Me & Skills</h2>
+
+            <div class="bento-container">
+                <div class="box box-large">
+                    <h3>Hi, I am a Web Dev Student</h3>
+                    <p>Currently pursuing my college degree from KIET Deemed to be University and learning how modern websites are structured using clean
+                        HTML and CSS layouts.</p>
+                </div>
+
+                <div class="box">
+                    <h3>Focus</h3>
+                    <p>Responsive Web Design & UI Structure</p>
+                </div>
+
+                <div class="box box-tall">
+                    <h3>Core Tech Stack</h3>
+                    <p>HTML5, CSS3, CSS Flexbox, CSS Grid, and basic JavaScript for interactive pages.</p>
+                </div>
+
+                <div class="box">
+                    <h3>Academic Year</h3>
+                    <p>2026 Batch | CSE AI</p>
+                </div>
+
+                <div class="box box-wide">
+                    <h3>Current Goal</h3>
+                    <p>Building projects from scratch without relying on heavy frameworks to master core layout
+                        fundamentals.</p>
+                </div>
+
+                <div class="box">
+                    <h3>Location</h3>
+                    <p>India</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Part 3: Flexbox Cards Section -->
+        <section id="cards" class="section-box">
+            <h2 class="heading">Practice Modules</h2>
+
+            <div class="flex-container">
+                <div class="card">
+                    <h3>1. Navigation Bar</h3>
+                    <p>Built using CSS Flexbox with space-between alignment to keep the logo and menu links cleanly
+                        separated.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Bento Grid Showcase</h3>
+                    <p>Designed with CSS Grid using 4 equal columns and custom row/column spanning classes for varied
+                        box sizes.</p>
+                </div>
+                <div class="card">
+                    <h3>3. Responsive Cards</h3>
+                    <p>Created with flex-wrap and equal flex-grow properties so cards automatically adjust on smaller
+                        screens.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="footer" id="contact">
+        <p>Created for College Web Development Practical | 2026</p>
+    </footer>
+
+</body>
+
+</html>
