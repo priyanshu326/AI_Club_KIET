@@ -1,5 +1,6 @@
+// Number is divisible by 3 and 5 but not 15
 #include<iostream>
-using namespace std;
+    using namespace std;
 int main()
 {
     int n;
